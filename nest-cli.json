@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/indexes/src",
+  "monorepo": true,
+  "root": "apps/indexes",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "tsConfigPath": "apps/indexes/tsconfig.app.json"
+  },
+  "projects": {
+    "indexes": {
+      "type": "application",
+      "root": "apps/indexes",
+      "entryFile": "main",
+      "sourceRoot": "apps/indexes/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/indexes/tsconfig.app.json"
+      }
+    }
+  }
+}

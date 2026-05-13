@@ -1,0 +1,43 @@
+{
+  "name": "mongodb-learning-path",
+  "version": "0.1.0",
+  "description": "Phase 1 homework — NestJS monorepo. Each MongoDB University unit lives in its own app under apps/.",
+  "private": true,
+  "scripts": {
+    "build": "nest build indexes",
+    "start": "nest start indexes",
+    "start:dev": "nest start indexes --watch",
+    "start:prod": "node dist/apps/indexes/main.js",
+    "seed:indexes": "ts-node -r tsconfig-paths/register apps/indexes/src/seed.ts",
+    "explain:indexes": "ts-node -r tsconfig-paths/register apps/indexes/src/explain.ts",
+    "lint": "eslint \"{apps,libs}/**/*.ts\" --fix",
+    "lint:check": "eslint \"{apps,libs}/**/*.ts\"",
+    "format": "prettier --write \"{apps,libs}/**/*.ts\"",
+    "format:check": "prettier --check \"{apps,libs}/**/*.ts\""
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.4.15",
+    "@nestjs/config": "^3.3.0",
+    "@nestjs/core": "^10.4.15",
+    "@nestjs/mongoose": "^10.1.0",
+    "@nestjs/platform-express": "^10.4.15",
+    "mongoose": "^8.9.5",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.4.9",
+    "@nestjs/schematics": "^10.2.3",
+    "@types/node": "^22.10.5",
+    "@typescript-eslint/eslint-plugin": "^8.20.0",
+    "@typescript-eslint/parser": "^8.20.0",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.2.1",
+    "prettier": "^3.4.2",
+    "ts-loader": "^9.5.2",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.7.3"
+  }
+}

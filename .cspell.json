@@ -1,0 +1,20 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "mongosh",
+    "multikey",
+    "nestjs",
+    "mongoose",
+    "tsconfig",
+    "createIndex",
+    "dropIndex",
+    "getIndexes",
+    "listIndexes",
+    "executionStats",
+    "isMultiKey",
+    "Carol",
+    "Airpods",
+    "interface-name-prefix"
+  ]
+}
