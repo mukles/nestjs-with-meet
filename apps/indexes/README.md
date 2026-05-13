@@ -2,6 +2,14 @@
 
 Companion code for the [MongoDB University "MongoDB Indexes" unit](https://learn.mongodb.com/learn/course/mongodb-indexes).
 
+## Course completion
+
+- **Course:** [MongoDB Indexes](https://learn.mongodb.com/learn/course/mongodb-indexes)
+- **Status:** 100% Complete · 1.75 Hours
+- **Certificate screenshot:** [docs/completion.png](docs/completion.png)
+
+![MongoDB Indexes — 100% Complete](docs/completion.png)
+
 ## What the course covered
 
 - **Index types**: single-field, compound (2–32 fields), multikey (array field)
