@@ -9,7 +9,7 @@ import { UsersModule } from "./users/users.module";
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
     MongooseModule.forRoot(
-      process.env.MONGODB_URI ?? "mongodb://localhost:27017/mongodb_indexes_demo",
+      process.env.MONGODB_URI_INDEXES ?? "mongodb://localhost:27017/mongodb_indexes_demo",
     ),
     UsersModule,
     ProductsModule,

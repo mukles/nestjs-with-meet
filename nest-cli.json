@@ -17,6 +17,15 @@
       "compilerOptions": {
         "tsConfigPath": "apps/indexes/tsconfig.app.json"
       }
+    },
+    "crud": {
+      "type": "application",
+      "root": "apps/crud",
+      "entryFile": "main",
+      "sourceRoot": "apps/crud/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/crud/tsconfig.app.json"
+      }
     }
   }
 }
